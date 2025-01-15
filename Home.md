@@ -1,5 +1,3 @@
-# Energy Access Explorer Tool
-
 The Energy Access Explorer is a powerful platform designed to help users explore and understand energy access data through interactive visualizations. It’s an intuitive tool that brings together geospatial data on energy poverty, infrastructure, and resources, making it easier for researchers, policymakers, and the public to gain insights and make informed decisions.
 
 ## Overview
